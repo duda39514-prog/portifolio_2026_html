@@ -1,5 +1,4 @@
 *{margin: 0;
-<<<<<<< HEAD
 
     padding: 0;
 
@@ -89,7 +88,6 @@ nav ul li a:hover {
 
     cursor: pionter;
 
-=======
     padding: 0;
     box-sizing: border-box;
 }
@@ -134,7 +132,6 @@ nav ul li a {
 nav ul li a:hover {
     color: rgb(39, 114, 179);
     cursor: pionter;
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 }
 section {
     padding: 35px;
@@ -145,7 +142,6 @@ section {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
 }
 .container {
-<<<<<<< HEAD
 
     max-width: 50%;
 
@@ -153,11 +149,9 @@ section {
 
     gap: 16px;
 
-=======
     max-width: 50%;
     margin: 0 auto;
     gap: 16px;
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 }
 
 #projetos .container {
@@ -170,19 +164,14 @@ section {
 }
 
 h2 {
-<<<<<<< HEAD
-
     margin-bottom: 16px;
 
-=======
     margin-bottom: 16px;
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 }
 
 
 
 .sobre-mim {
-<<<<<<< HEAD
 
     display: flex;
 
@@ -190,17 +179,14 @@ h2 {
 
     gap: 16px;
 
-=======
     display: flex;
     align-items: center;
     gap: 16px;
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 }
 
 
 
 .foto-perfil {
-<<<<<<< HEAD
 
     width: 150px;
 
@@ -222,7 +208,6 @@ h2 {
 
     flex-direction: wrap;
 
-=======
     width: 150px;
     height: 150px;
     border-radius: 50%;
@@ -233,15 +218,9 @@ h2 {
 .cards {
       display: flex;
     flex-direction: wrap;
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
     gap: 16px;     
 }
 
-
-<<<<<<< HEAD
-
-=======
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 .card {
   background-image: url('2006.jpg');
     background-size: 100% 100%; 
@@ -440,10 +419,7 @@ a.card-link {
 .card-link:hover .card {
     opacity: 0.9;
 }
-<<<<<<< HEAD
 
-=======
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
 .hobby {
     position: relative; 
 }
@@ -466,8 +442,4 @@ a.hobby-link {
 
 .hobby-link:hover .card {
     opacity: 0.9;
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
