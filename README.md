@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-# portifolio_2026_html
-"# portif-lio" 
-=======
+
 # Portifólio 2026
 
 <!DOCTYPE html>
@@ -133,11 +130,3 @@
 
 
 </html>
->>>>>>> f92e759fe3c9cfb0de89e217af5961e85135681e
-"# portif-lio" 
-"# portif-lio" 
-"# portif-lio" 
-"# portifolio_2026_html" 
-"# portifolio_2026_html" 
-"# portif-lio" 
-# portif-lio
